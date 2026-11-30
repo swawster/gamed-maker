@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"ever_higher",
   "parent":{
-    "name":"gamed maker",
-    "path":"gamed maker.yyp",
+    "name":"objects",
+    "path":"folders/objects.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

@@ -56,7 +56,7 @@ if (place_meeting(x, y, oFlag))
 }
 
 //death
-if (place_meeting(x, y, Object4))
+if (place_meeting(x, y, Object4)) or keyboard_check(vk_lcontrol)
 {
 	room_restart();
 }
