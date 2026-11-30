@@ -41,9 +41,9 @@ if place_meeting(x, y+1, oSolid)
 }
 
 //also cuts momentum, but this time on ceilings
-if place_meeting(x, y-1, oSolid)
+if place_meeting(x, y-1, oSolid) and ysp > 0
 {
-	ysp = ysp * -1
+	ysp = 0.1
 }
 
 //applys all of the changes to the player's position
