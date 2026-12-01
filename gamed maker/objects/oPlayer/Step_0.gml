@@ -2,6 +2,10 @@ if ysp < 5//gravity
 {
 	ysp += 0.1
 }
+else
+{
+	ysp += 0.01
+}
 
 //wraps the player around the screen
 move_wrap(true, true, 16)
@@ -36,14 +40,15 @@ if place_meeting(x, y+1, oSolid)
 	//allows player to jump
 	if keyboard_check(vk_up)
 	{
-		ysp = jmph
+		ysp = -2.5
 	}
 }
 
 //also cuts momentum, but this time on ceilings
-if place_meeting(x, y-1, oSolid) and ysp > 0
+if place_meeting(x, y-1, oSolid)
 {
-	ysp = 0.1
+	ysp = ysp * -1
+	show_debug_message(ysp)
 }
 
 //applys all of the changes to the player's position
