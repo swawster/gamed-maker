@@ -2,13 +2,9 @@ if ysp < 5//gravity
 {
 	ysp += 0.1
 }
-else
-{
-	ysp += 0.01
-}
 
 //wraps the player around the screen
-move_wrap(true, true, 16)
+move_wrap(true, true, 14)
 
 //both this and the next if slow down the player
 if xsp > 0
