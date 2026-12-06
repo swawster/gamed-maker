@@ -53,5 +53,10 @@ move_and_collide(xsp, ysp, oSolid)
 //death
 if (place_meeting(x, y, oSpike)) or keyboard_check(vk_lcontrol)
 {
-	room_restart();
+	global.scrllspd-=0.001
 }
+
+depth=-3
+
+global.px=x
+global.py=y
