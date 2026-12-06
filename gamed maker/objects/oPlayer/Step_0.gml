@@ -50,14 +50,8 @@ if place_meeting(x, y-1, oSolid)
 //applys all of the changes to the player's position
 move_and_collide(xsp, ysp, oSolid)
 
-//finishes the level when touching flag
-if (place_meeting(x, y, oFlag))
-{
-	room_goto_next();
-}
-
 //death
-if (place_meeting(x, y, Object4)) or keyboard_check(vk_lcontrol)
+if (place_meeting(x, y, oSpike)) or keyboard_check(vk_lcontrol)
 {
 	room_restart();
 }
