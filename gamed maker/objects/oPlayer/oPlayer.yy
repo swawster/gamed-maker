@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sPlayer",
-    "path":"sprites/sPlayer/sPlayer.yy",
+    "name":"sChudlife",
+    "path":"sprites/sChudlife/sChudlife.yy",
   },
   "spriteMaskId":null,
   "visible":true,
