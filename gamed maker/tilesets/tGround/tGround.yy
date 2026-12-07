@@ -1,0 +1,41 @@
+{
+  "$GMTileSet":"v1",
+  "%Name":"tGround",
+  "autoTileSets":[],
+  "macroPageTiles":{
+    "SerialiseHeight":21,
+    "SerialiseWidth":14,
+    "TileCompressedData":[
+      -152,0,1,1,-28,0,1,1,-7,0,1,1,-5,0,1,1,-7,0,-2,1,-3,0,-2,1,-8,0,-5,1,-71,0,
+    ],
+    "TileDataFormat":1,
+  },
+  "name":"tGround",
+  "out_columns":1,
+  "out_tilehborder":0,
+  "out_tilevborder":0,
+  "parent":{
+    "name":"gamed maker",
+    "path":"gamed maker.yyp",
+  },
+  "resourceType":"GMTileSet",
+  "resourceVersion":"2.0",
+  "spriteId":{
+    "name":"Sprite10",
+    "path":"sprites/Sprite10/Sprite10.yy",
+  },
+  "spriteNoExport":false,
+  "textureGroupId":{
+    "name":"Default",
+    "path":"texturegroups/Default",
+  },
+  "tileAnimationFrames":[],
+  "tileAnimationSpeed":15.0,
+  "tileHeight":16,
+  "tilehsep":0,
+  "tilevsep":0,
+  "tileWidth":16,
+  "tilexoff":0,
+  "tileyoff":0,
+  "tile_count":1,
+}

@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sSolid",
-    "path":"sprites/sSolid/sSolid.yy",
+    "name":"sGround",
+    "path":"sprites/sGround/sGround.yy",
   },
   "spriteMaskId":null,
   "visible":true,
