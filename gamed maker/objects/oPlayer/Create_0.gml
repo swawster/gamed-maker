@@ -6,6 +6,8 @@ ysp = 0;
 topsp = 2;
 acc = 0.2;
 dacc = 0.1;
-jmph = -2.5
+jmph = -2.5;
 
 global.scrllspd=1
+global.health=100
+global.invin=0

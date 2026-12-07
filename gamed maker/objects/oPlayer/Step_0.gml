@@ -51,12 +51,16 @@ if place_meeting(x, y-1, oSolid)
 move_and_collide(xsp, ysp, oSolid)
 
 //death
-if (place_meeting(x, y, oSpike)) or keyboard_check(vk_lcontrol)
+if ((place_meeting(x, y, oSpike)) or keyboard_check(vk_lcontrol)) and invin=0
 {
-	global.scrllspd-=0.001
+	global.scrllspd-=0.01
+	global.health-=10
+	global.invin=1
 }
 
 depth=-3
 
 global.px=x
 global.py=y
+show_debug_message(global.health)
+

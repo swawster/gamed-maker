@@ -1,2 +1,2 @@
-path_start(Path1, 15, path_action_continue, true)
+x-=2*global.scrllspd
 show_debug_message(x, y)
