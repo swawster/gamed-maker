@@ -1,0 +1,25 @@
+{
+  "$GMPath":"",
+  "%Name":"acidbug_spawn",
+  "closed":false,
+  "kind":1,
+  "name":"acidbug_spawn",
+  "parent":{
+    "name":"paths",
+    "path":"folders/paths.yy",
+  },
+  "points":[
+    {"speed":100.0,"x":350.06097,"y":53.339058,},
+    {"speed":100.0,"x":348.40118,"y":56.21125,},
+    {"speed":100.0,"x":340.6355,"y":65.956024,},
+    {"speed":100.0,"x":330.5094,"y":67.155464,},
+    {"speed":100.0,"x":325.8624,"y":67.161064,},
+    {"speed":100.0,"x":308.07062,"y":66.495766,},
+    {"speed":100.0,"x":290.2586,"y":62.01406,},
+    {"speed":100.0,"x":239.8624,"y":35.514,},
+    {"speed":100.0,"x":223.46722,"y":23.791405,},
+  ],
+  "precision":4,
+  "resourceType":"GMPath",
+  "resourceVersion":"2.0",
+}

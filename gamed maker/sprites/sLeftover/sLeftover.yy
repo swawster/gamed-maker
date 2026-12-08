@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"sprites",
-    "path":"folders/sprites.yy",
+    "name":"sprite_laftovers",
+    "path":"folders/sprites/sprite_laftovers.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

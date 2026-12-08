@@ -1,12 +1,12 @@
 {
   "$GMPath":"",
-  "%Name":"Path1",
+  "%Name":"acidbug_main",
   "closed":true,
   "kind":1,
-  "name":"Path1",
+  "name":"acidbug_main",
   "parent":{
-    "name":"gamed maker",
-    "path":"gamed maker.yyp",
+    "name":"paths",
+    "path":"folders/paths.yy",
   },
   "points":[
     {"speed":100.0,"x":207.0,"y":28.0,},

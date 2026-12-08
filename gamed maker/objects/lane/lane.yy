@@ -6,8 +6,8 @@
   "name":"lane",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"leftovers",
+    "path":"folders/objects/leftovers.yy",
   },
   "parentObjectId":null,
   "persistent":false,
