@@ -51,11 +51,13 @@ if place_meeting(x, y-1, oSolid)
 move_and_collide(xsp, ysp, oSolid)
 
 //death
-if ((place_meeting(x, y, oSpike)) or keyboard_check(vk_lcontrol)) and invin=0
+if ((place_meeting(x, y, oSpike)) or keyboard_check(vk_lcontrol)) and global.invin=0
 {
 	global.scrllspd-=0.01
 	global.health-=10
 	global.invin=1
+	alarm_set(0, 100)
+	image_alpha=0.5
 }
 
 depth=-3

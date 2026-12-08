@@ -36,6 +36,7 @@
     {"id":{"name":"oPoisonbutterfly","path":"objects/oPoisonbutterfly/oPoisonbutterfly.yy",},},
     {"id":{"name":"oSolid","path":"objects/oSolid/oSolid.yy",},},
     {"id":{"name":"oSpike","path":"objects/oSpike/oSpike.yy",},},
+    {"id":{"name":"oUimanager","path":"objects/oUimanager/oUimanager.yy",},},
     {"id":{"name":"sound_controller","path":"objects/sound_controller/sound_controller.yy",},},
     {"id":{"name":"Path1","path":"paths/Path1/Path1.yy",},},
     {"id":{"name":"main","path":"rooms/main/main.yy",},},
