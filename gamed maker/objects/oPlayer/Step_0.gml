@@ -51,7 +51,7 @@ if place_meeting(x, y-1, oSolid)
 move_and_collide(xsp, ysp, oSolid)
 
 //death
-if ((place_meeting(x, y, oSpike)) or keyboard_check(vk_lcontrol)) and global.invin=0
+if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit)) or keyboard_check(vk_lcontrol)) and global.invin=0
 {
 	global.scrllspd-=0.01
 	global.health-=10

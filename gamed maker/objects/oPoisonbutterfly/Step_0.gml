@@ -1,2 +1,5 @@
 x-=2*global.scrllspd
-show_debug_message(x, y)
+if random(1)<0.01
+{
+	instance_create_layer(x, y, "instances", oAcid_spit)
+}

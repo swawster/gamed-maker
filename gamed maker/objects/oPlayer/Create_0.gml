@@ -8,6 +8,7 @@ acc = 0.2;
 dacc = 0.1;
 jmph = -2.5;
 
-global.scrllspd=1
+global.scrllspd=11
 global.health=100
 global.invin=0
+global.xp=0

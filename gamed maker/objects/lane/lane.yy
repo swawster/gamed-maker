@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite7",
-    "path":"sprites/Sprite7/Sprite7.yy",
+    "name":"sLeftover2",
+    "path":"sprites/sLeftover2/sLeftover2.yy",
   },
   "spriteMaskId":null,
   "visible":true,
