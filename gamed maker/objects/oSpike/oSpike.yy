@@ -8,8 +8,8 @@
   "name":"oSpike",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"unused",
+    "path":"folders/objects/unused.yy",
   },
   "parentObjectId":null,
   "persistent":false,

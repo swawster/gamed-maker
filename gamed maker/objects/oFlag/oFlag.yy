@@ -6,8 +6,8 @@
   "name":"oFlag",
   "overriddenProperties":[],
   "parent":{
-    "name":"leftovers",
-    "path":"folders/objects/leftovers.yy",
+    "name":"unused",
+    "path":"folders/objects/unused.yy",
   },
   "parentObjectId":null,
   "persistent":false,
