@@ -1,1 +1,2 @@
-purpose=""
+purpose="";
+rotate=0;

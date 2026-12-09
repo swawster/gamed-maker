@@ -1,0 +1,3 @@
+sprite_index=sGambling_button
+image_xscale=2
+image_yscale=2

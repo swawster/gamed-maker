@@ -1,0 +1,3 @@
+sprite_index=sExplode_button
+image_xscale=2
+image_yscale=2
