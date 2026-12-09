@@ -15,8 +15,8 @@
     {"$GMFolder":"","%Name":"paths","folderPath":"folders/paths.yy","name":"paths","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sfx","folderPath":"folders/sfx.yy","name":"sfx","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sprites","folderPath":"folders/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"sprite_laftovers","folderPath":"folders/sprites/sprite_laftovers.yy","name":"sprite_laftovers","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"ui_elements","folderPath":"folders/sprites/ui_elements.yy","name":"ui_elements","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"sprite_laftovers","folderPath":"folders/sprites/sprite_laftovers.yy","name":"sprite_laftovers","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[
     {"link":"io.gamemaker.gm_filter_twirl_distort-1.0.0","name":"io.gamemaker.gm_filter_twirl_distort-1.0.0","path":"io.gamemaker.gm_filter_twirl_distort-1.0.0.yyp",},
@@ -44,7 +44,6 @@
     {"id":{"name":"oPoisonbutterfly","path":"objects/oPoisonbutterfly/oPoisonbutterfly.yy",},},
     {"id":{"name":"oSolid","path":"objects/oSolid/oSolid.yy",},},
     {"id":{"name":"oSpike","path":"objects/oSpike/oSpike.yy",},},
-    {"id":{"name":"oUi_button","path":"objects/oUi_button/oUi_button.yy",},},
     {"id":{"name":"sound_controller","path":"objects/sound_controller/sound_controller.yy",},},
     {"id":{"name":"acidbug_main","path":"paths/acidbug_main/acidbug_main.yy",},},
     {"id":{"name":"acidbug_spawn","path":"paths/acidbug_spawn/acidbug_spawn.yy",},},
