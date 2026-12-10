@@ -65,6 +65,16 @@ if global.choice="attack" and (keyboard_check(ord("Z")))
 	sprite_index=sChudlife_attack
 }
 
+if sprite_index=sChudlife_attack and place_meeting(x ,y, oPoisonbutterfly)
+{
+	show_debug_message("hit")
+	global.player_state="hit"
+}
+else
+{
+	global.player_state=""
+}
+
 depth=-3
 
 global.px=x
