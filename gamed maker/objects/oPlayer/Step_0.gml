@@ -60,7 +60,10 @@ if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit)) or keyboa
 	image_alpha=0.5
 }
 
-if global.choice="attack"
+if global.choice="attack" and (keyboard_check(ord("Z")))
+{
+	sprite_index=sChudlife_attack
+}
 
 depth=-3
 

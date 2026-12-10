@@ -56,6 +56,7 @@
     {"id":{"name":"ever_higher","path":"sounds/ever_higher/ever_higher.yy",},},
     {"id":{"name":"sAcid_spit","path":"sprites/sAcid_spit/sAcid_spit.yy",},},
     {"id":{"name":"sBackground","path":"sprites/sBackground/sBackground.yy",},},
+    {"id":{"name":"sChudlife_attack","path":"sprites/sChudlife_attack/sChudlife_attack.yy",},},
     {"id":{"name":"sChudlife","path":"sprites/sChudlife/sChudlife.yy",},},
     {"id":{"name":"sEnemy","path":"sprites/sEnemy/sEnemy.yy",},},
     {"id":{"name":"sExplode_button","path":"sprites/sExplode_button/sExplode_button.yy",},},
