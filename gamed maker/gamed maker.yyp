@@ -10,6 +10,7 @@
   },
   "defaultScriptType":0,
   "Folders":[
+    {"$GMFolder":"","%Name":"animcurves","folderPath":"folders/animcurves.yy","name":"animcurves","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"objects","folderPath":"folders/objects.yy","name":"objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"unused","folderPath":"folders/objects/unused.yy","name":"unused","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"paths","folderPath":"folders/paths.yy","name":"paths","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -33,6 +34,7 @@
   },
   "name":"gamed maker",
   "resources":[
+    {"id":{"name":"aButtonmoves","path":"animcurves/aButtonmoves/aButtonmoves.yy",},},
     {"id":{"name":"game_manager","path":"objects/game_manager/game_manager.yy",},},
     {"id":{"name":"lane","path":"objects/lane/lane.yy",},},
     {"id":{"name":"oAcid_spit","path":"objects/oAcid_spit/oAcid_spit.yy",},},
@@ -50,6 +52,7 @@
     {"id":{"name":"acidbug_spawn","path":"paths/acidbug_spawn/acidbug_spawn.yy",},},
     {"id":{"name":"main","path":"rooms/main/main.yy",},},
     {"id":{"name":"title","path":"rooms/title/title.yy",},},
+    {"id":{"name":"Sequence1","path":"sequences/Sequence1/Sequence1.yy",},},
     {"id":{"name":"ever_higher","path":"sounds/ever_higher/ever_higher.yy",},},
     {"id":{"name":"sAcid_spit","path":"sprites/sAcid_spit/sAcid_spit.yy",},},
     {"id":{"name":"sBackground","path":"sprites/sBackground/sBackground.yy",},},

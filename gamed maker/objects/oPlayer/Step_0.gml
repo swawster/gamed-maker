@@ -60,9 +60,9 @@ if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit)) or keyboa
 	image_alpha=0.5
 }
 
+if global.choice="attack"
+
 depth=-3
 
 global.px=x
 global.py=y
-show_debug_message(global.health)
-
