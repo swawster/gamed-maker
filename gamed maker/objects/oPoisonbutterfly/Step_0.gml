@@ -6,7 +6,10 @@ if random(2)<0.01
 if place_meeting(x, y, oPlayer) and global.player_state="hit"
 {
 	ehealth-=1
+	image_alpha=0.5
+	alarm_set(2, 20)
 }
+
 if ehealth=0
 {
 	instance_destroy()

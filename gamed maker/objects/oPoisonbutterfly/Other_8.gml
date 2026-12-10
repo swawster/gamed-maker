@@ -1,1 +1,1 @@
-path_start(acidbug_main, 4, path_action_stop, false)
+path_start(acidbug_main, 2, path_action_stop, false)
