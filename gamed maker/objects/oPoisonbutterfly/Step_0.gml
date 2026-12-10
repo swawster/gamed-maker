@@ -1,7 +1,8 @@
 x-=2*global.scrllspd
 if random(2)<0.01
 {
-	instance_create_layer(x, y, "instances", oAcid_spit)
+	sprite_index=sPoison_attack
+	alarm_set(3, 50)
 }
 if place_meeting(x, y, oPlayer) and global.player_state="hit"
 {

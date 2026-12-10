@@ -9,3 +9,5 @@ else
 {
 	image_alpha=1
 }
+if global.choice and keyboard_check(vk_up)
+{

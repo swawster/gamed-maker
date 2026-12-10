@@ -6,4 +6,4 @@ else
 {
 	turn=0
 }
-alarm_set(1, 250)
+alarm_set(1, 500)

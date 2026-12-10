@@ -1,3 +1,3 @@
-alarm_set(1, 250)
+alarm_set(1, 500)
 turn=0
 global.turn=0
