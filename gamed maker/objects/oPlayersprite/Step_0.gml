@@ -9,5 +9,16 @@ else
 {
 	image_alpha=1
 }
-if global.choice and keyboard_check(vk_up)
+if (global.choice="attack" or global.choice="heal") and keyboard_check(vk_up)
 {
+	sprite_index=sPlayer_attack
+	if place_meeting(x, y, oPoisonbutterfly)
+	{
+		global.player_state="hit2"
+		show_debug_message("hit2")
+	}
+	else if global.player_state="hit2" global.player_state=""
+}
+else sprite_index=sPlayer
+
+image_speed=global.scrllspd

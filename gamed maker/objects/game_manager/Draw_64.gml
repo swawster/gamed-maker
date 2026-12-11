@@ -1,1 +1,1 @@
-draw_healthbar(16, 144, 112, 176, global.health, c_black, c_red, c_green, 0, true, true)
+draw_healthbar(16, 144, 112, 176, global.phealth, c_black, c_red, c_green, 0, true, true)

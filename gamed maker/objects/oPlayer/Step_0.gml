@@ -54,7 +54,7 @@ move_and_collide(xsp, ysp, oSolid)
 if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit)) or keyboard_check(vk_lcontrol)) and global.invin=0
 {
 	global.scrllspd-=0.01
-	global.health-=10
+	global.phealth-=10
 	global.invin=1
 	alarm_set(0, 100)
 	image_alpha=0.5
@@ -70,10 +70,26 @@ if sprite_index=sChudlife_attack and image_index<1 and place_meeting(x ,y, oPois
 	show_debug_message("hit")
 	global.player_state="hit"
 }
-else
+else if global.player_state="hit"
 {
 	global.player_state=""
 }
+
+if global.choice="heal" and (keyboard_check(ord("Z")))
+{
+	sprite_index=sChudlife_attack
+}
+
+if sprite_index=sChudlife_attack and image_index<1 and place_meeting(x ,y, oLifeseed)
+{
+	show_debug_message("hit")
+	global.player_state="hit"
+}
+else if global.player_state="hit"
+{
+	global.player_state=""
+}
+
 
 depth=-3
 
