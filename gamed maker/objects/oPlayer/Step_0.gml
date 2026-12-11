@@ -51,7 +51,7 @@ if place_meeting(x, y-1, oSolid)
 move_and_collide(xsp, ysp, oSolid)
 
 //death
-if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit)) or keyboard_check(vk_lcontrol)) and global.invin=0
+if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit) or (place_meeting(x, y, oMoth)) and global.player_state="") or keyboard_check(vk_lcontrol)) and global.invin=0
 {
 	global.scrllspd-=0.01
 	global.phealth-=10
@@ -63,6 +63,7 @@ if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit)) or keyboa
 if global.choice="attack" and (keyboard_check(ord("Z")))
 {
 	sprite_index=sChudlife_attack
+	instance_create_layer(x, y, "Instances", oAttack_hitbox)
 }
 
 if sprite_index=sChudlife_attack and image_index<1 and place_meeting(x ,y, oPoisonbutterfly)

@@ -1,3 +1,3 @@
 purpose="";
 rotate=0;
-global.choice=""
+global.choice="attack"
