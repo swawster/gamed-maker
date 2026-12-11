@@ -52,6 +52,7 @@
     {"id":{"name":"sound_controller","path":"objects/sound_controller/sound_controller.yy",},},
     {"id":{"name":"acidbug_main","path":"paths/acidbug_main/acidbug_main.yy",},},
     {"id":{"name":"acidbug_spawn","path":"paths/acidbug_spawn/acidbug_spawn.yy",},},
+    {"id":{"name":"moth_main","path":"paths/moth_main/moth_main.yy",},},
     {"id":{"name":"main","path":"rooms/main/main.yy",},},
     {"id":{"name":"title","path":"rooms/title/title.yy",},},
     {"id":{"name":"Sequence1","path":"sequences/Sequence1/Sequence1.yy",},},
