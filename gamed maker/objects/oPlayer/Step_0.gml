@@ -51,7 +51,8 @@ if place_meeting(x, y-1, oSolid)
 move_and_collide(xsp, ysp, oSolid)
 
 //death
-if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit) or (place_meeting(x, y, oMoth)) and global.player_state="") or keyboard_check(vk_lcontrol)) and global.invin=0
+if ((place_meeting(x, y, oSpike)) or (place_meeting(x, y, oAcid_spit) or (place_meeting(x, y, oMoth)) 
+and global.player_state="") or keyboard_check(vk_lcontrol)) and global.invin=0
 {
 	global.scrllspd-=0.01
 	global.phealth-=10
@@ -91,8 +92,11 @@ else if global.player_state="hit"
 	global.player_state=""
 }
 
-
+image_xscale=global.pscale
+image_yscale=global.pscale
 depth=-3
+global.topsp=3*global.pscale
 
 global.px=x
 global.py=y
+

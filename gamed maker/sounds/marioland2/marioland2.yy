@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"marioland2",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":56.7,
+  "exportDir":"",
+  "name":"marioland2",
+  "parent":{
+    "name":"gamed maker",
+    "path":"gamed maker.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"marioland2.mp3",
+  "volume":1.0,
+}
