@@ -43,7 +43,7 @@ if place_meeting(x, y+1, oSolid)
 //also cuts momentum, but this time on ceilings
 if place_meeting(x, y-1, oSolid)
 {
-	ysp = ysp * -1
+	y-=2
 	show_debug_message(ysp)
 }
 

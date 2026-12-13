@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"glacier",
   "parent":{
-    "name":"gamed maker",
-    "path":"gamed maker.yyp",
+    "name":"music",
+    "path":"folders/sfx/music.yy",
   },
   "preload":false,
   "resourceType":"GMSound",

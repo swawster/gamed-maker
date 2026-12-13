@@ -1,5 +1,5 @@
 x=global.px
-y=(global.py)-4
+y=(global.py)-(4*global.pscale)
 depth=-4
 if global.invin=1
 {
@@ -22,3 +22,6 @@ if (global.choice="attack" or global.choice="heal") and keyboard_check(vk_up)
 else sprite_index=sPlayer
 
 image_speed=global.scrllspd
+
+image_xscale=global.pscale
+image_yscale=global.pscale

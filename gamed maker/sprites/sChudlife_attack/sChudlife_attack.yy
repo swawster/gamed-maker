@@ -26,7 +26,7 @@
   ],
   "name":"sChudlife_attack",
   "nineSlice":null,
-  "origin":0,
+  "origin":6,
   "parent":{
     "name":"sprites",
     "path":"folders/sprites.yy",
@@ -94,7 +94,7 @@
     "visibleRange":null,
     "volume":1.0,
     "xorigin":0,
-    "yorigin":0,
+    "yorigin":47,
   },
   "swatchColours":null,
   "swfPrecision":0.5,

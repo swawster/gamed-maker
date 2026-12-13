@@ -15,3 +15,4 @@ global.phealth=100
 global.invin=0
 global.xp=0
 global.player_state=""
+global.pscale=1
