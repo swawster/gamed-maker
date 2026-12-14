@@ -2,6 +2,7 @@ x-=2*global.scrllspd
 if random(2)<0.01
 {
 	sprite_index=sPoison_attack
+	audio_play_sound(poison_charge, 1, false)
 	alarm_set(3, 50)
 }
 if (place_meeting(x, y, oPlayer) and global.player_state="hit") or 
@@ -18,5 +19,6 @@ if (place_meeting(x, y, oPlayer) and global.player_state="hit") or
 if ehealth=0
 {
 	instance_destroy()
-	global.scrllspd+=0.05
+	audio_play_sound(hurt8, 4, false)
+	global.scrllspd+=0.1
 }

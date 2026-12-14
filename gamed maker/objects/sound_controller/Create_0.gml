@@ -1,7 +1,7 @@
 if os_browser = browser_not_a_browser
 {
 	audio_stop_all();
-	audio_play_sound(marioland2, 10, true, +0.05);
+	audio_play_sound(glacier, 10, true, +1);
 	isbrowser = false;
 	inputgot = 0;
 }

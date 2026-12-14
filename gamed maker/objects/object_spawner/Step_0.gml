@@ -1,6 +1,6 @@
-if random(150-(global.scrllspd*10))<=0.05
+if random(75-((global.scrllspd*5)/2))<=0.1
 {instance_create_layer(x, random_range(58, 100), "instances", oPoisonbutterfly)}
-if random(150-(global.scrllspd*10))<=0.05
+if random(75-((global.scrllspd*5)/2))<=0.1
 {instance_create_layer(x, random_range(58, 100), "instances", oMoth)}
 
 if global.choice="heal" and prev_choice!="heal"
@@ -11,8 +11,11 @@ if global.choice="heal" and prev_choice!="heal"
 	}
 }
 prev_choice=global.choice
-if global.choice="gamble" and gamblespawned=0 {instance_create_layer(320/2, 180/2, "instances", oSlots)
-	gamblespawned=1}
-if (global.turn=1 and global.choice="gamble" and gamblespawned=0)
-{gamblespawned=0 global.choice="" show_debug_message("changed")}
-show_debug_message(random(150-global.scrllspd))
+if global.choice="gamble" and global.gamblespawned=0 {instance_create_layer(320/2, 180/2, "instances", oSlots)
+	global.gamblespawned=1}
+
+
+show_debug_message(global.gamblespawned)
+if prev_turn=0
+{}
+prev_turn=global.turn

@@ -59,6 +59,7 @@ and global.player_state="") or keyboard_check(vk_lcontrol)) and global.invin=0
 	global.invin=1
 	alarm_set(0, 100)
 	image_alpha=0.5
+	audio_play_sound(hurt1, 1, false)
 }
 
 if global.choice="attack" and (keyboard_check(ord("Z")))
@@ -100,3 +101,5 @@ global.topsp=3*global.pscale
 global.px=x
 global.py=y
 
+if global.scrllspd>11.5
+{room_goto_next()}

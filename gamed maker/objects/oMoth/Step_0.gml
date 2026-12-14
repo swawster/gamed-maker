@@ -11,5 +11,6 @@ if (place_meeting(x, y, oAttack_hitbox)) or
 if ehealth=0
 {
 	instance_destroy()
-	global.scrllspd+=0.05
+	audio_play_sound(hurt9, 4, false)
+	global.scrllspd+=0.1
 }

@@ -4,4 +4,6 @@ input = function (_touch_id, _touch_x, _touch_y)
 }
 prev_choice=""
 
-gamblespawned=0;
+global.gamblespawned=0;
+
+prev_turn=0

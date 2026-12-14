@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"marioland2.mp3",
+  "soundFile":"marioland2.wav",
   "volume":1.0,
 }

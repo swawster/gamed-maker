@@ -1,0 +1,1 @@
+draw_text(320/2, 180/2, "press any key")

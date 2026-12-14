@@ -1,0 +1,1 @@
+global.scrllspd=0

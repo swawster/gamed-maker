@@ -1,0 +1,2 @@
+sprite_index=sGrass
+image_speed=0
